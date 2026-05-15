@@ -1,7 +1,7 @@
 # 🪐 科学クイズゲーム (Science Quiz GUI App)
 
 TypeScript と Webpack で構築された、オブジェクト指向設計に基づくスタイリッシュなブラウザ型科学クイズゲームです。
-
+<img width="1918" height="982" alt="スクリーンショット 2026-05-15 142532" src="https://github.com/user-attachments/assets/2433691b-d21d-4d7d-ad1b-db799f99685e" />
 ## 🧪 特徴
 - **ジャンル選択機能**: 生物学 🌿、化学 🧪、物理学 ⚡、および全ジャンルから選択して挑戦可能。
 - **堅牢な型定義**: TypeScriptのリテラル型や `Record` ユーティリティ型を活用し、問題データとUIロジックの不整合を完全に排除。
@@ -36,4 +36,4 @@ npx webpack -c webpack.config.js
 Bash
 npx light-server -s . -p 8080
 起動後、自動的にブラウザが立ち上がるか、または http://localhost:8080 にアクセスしてください。
-<img width="1918" height="982" alt="スクリーンショット 2026-05-15 142532" src="https://github.com/user-attachments/assets/2433691b-d21d-4d7d-ad1b-db799f99685e" />
+
