@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>科学クイズゲーム 🧪</title>
+  <style>
+    body { font-family: 'Helvetica Neue', Arial, sans-serif; background: #f0f2f5; padding: 20px; display: flex; justify-content: center; }
+    #app { background: white; width: 500px; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+    .hidden { display: none !important; }
+    .btn { display: block; width: 100%; padding: 12px; margin: 10px 0; background: #007bff; color: white; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; text-align: left; }
+    .btn:hover { background: #0056b3; }
+    #explanation-area { background: #e9ecef; padding: 15px; border-radius: 6px; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div id="menu-screen">
+      <h2>🪐 科学クイズゲーム</h2>
+      <p>ジャンルを選択してください：</p>
+      <button class="btn" data-genre="biology">生物学 🌿</button>
+      <button class="btn" data-genre="chemistry">化学 🧪</button>
+      <button class="btn" data-genre="physics">物理学 ⚡</button>
+      <button class="btn" data-genre="all">すべてのジャンル 🌍</button>
+    </div>
+
+    <div id="quiz-screen" class="hidden">
+      <h3 id="quiz-info">第 1 問 [ジャンル]</h3>
+      <p id="question-text" style="font-size: 18px; font-weight: bold;"></p>
+      <div id="options-container"></div>
+      
+      <div id="feedback-area" class="hidden">
+        <h4 id="result-message"></h4>
+        <p id="explanation-text"></p>
+        <button id="next-btn" class="btn" style="text-align:center; background:#28a745;">次の問題へ</button>
+      </div>
+    </div>
+
+    <div id="result-screen" class="hidden">
+      <h2>🏁 ゲーム終了！</h2>
+      <p id="final-score" style="font-size: 20px; font-weight: bold;"></p>
+      <button id="restart-btn" class="btn" style="text-align:center;">タイトルに戻る</button>
+    </div>
+  </div>
+  <script src="dist/app.js"></script>
+</body>
+</html>
